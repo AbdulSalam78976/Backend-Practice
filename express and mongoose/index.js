@@ -1,5 +1,5 @@
 import express from 'express';
-import mongoose, { get } from 'mongoose';
+import mongoose from 'mongoose';
 import dotenv from 'dotenv';
 import blogRoutes from './routes/blogRoutes/blogRoutes.js';
 
